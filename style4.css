@@ -23,6 +23,49 @@ h1 {
   font-weight:bold ;
   font-size:45px ;
 }
+a {
+  outline-color: transparent;
+}
+
+a:link {
+  color: #290659;
+}
+
+a:visited {
+  color: #139da9;
+}
+
+a:focus {
+  text-decoration: none;
+  background: #feaac5;
+}
+
+a:hover {
+  text-decoration: none;
+  background: #feaac5;
+}
+
+a:active {
+  background: #290659;
+  color: #feaac5;
+}
+ul {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-evenly;
+  width: 100%;
+}
+ul {
+    border: 1px solid black;
+    border-radius: 12px;
+    padding-inline: 0;
+    padding: 2rem;
+  }
+li {
+    background-color: yellow;
+    list-style: none;
+    padding: 1rem;
+}
 h2 {
   color: rgb(3, 3, 57) ;
   font-family: "Luckiest Guy", cursive;
