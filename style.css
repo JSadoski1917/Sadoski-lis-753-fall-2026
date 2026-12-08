@@ -84,7 +84,6 @@ li {
   font-weight: bold;
   font-size: 1.2rem;
   padding: 1rem;
-  flex-direction: column;
 }
 .item:nth-child(1) {
   background-color: #cf7d26;
