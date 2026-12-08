@@ -83,11 +83,11 @@ li {
   border-radius: 8px;
   font-weight: bold;
   font-size: 1.2rem;
-  padding: 1rem;
+  padding: 2rem;
 }
 .item:nth-child(1) {
   background-color: #cf7d26;
-  flex-grow: 1(--grow-1);
+  flex-grow: var(--grow-1);
   flex-shrink: var(--shrink-1);
   flex-basis: var(--basis-1);
 }
