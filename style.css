@@ -71,7 +71,6 @@ li {
   border: 2px solid black;
   border-radius: 12px;
   display: flex;
-  flex-direction: column;
   gap: 1rem;
   height: 100px;
   padding: 1rem;
@@ -85,6 +84,7 @@ li {
   font-weight: bold;
   font-size: 1.2rem;
   padding: 1rem;
+  flex-direction: column;
 }
 .item:nth-child(1) {
   background-color: #cf7d26;
