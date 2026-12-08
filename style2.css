@@ -5,13 +5,6 @@ body {
     padding: 2rem;
     place-items: center;
 }
-header {
-  background: yellow;
-  height: 100px;
-  border: solid black;
-  padding: 15px;
-  margin: 15px;
-}
 h1 {
   text-align: center;
   color: rgb(3, 3, 57) ;
@@ -19,6 +12,11 @@ h1 {
   font-style:normal ;
   font-weight:bold ;
   font-size:45px ;
+  background: yellow;
+  height: 100px;
+  border: solid black;
+  padding: 15px;
+  margin: 15px;
 }
 a {
   outline-color: transparent;
